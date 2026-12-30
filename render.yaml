@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: craftland-web
+    runtime: python
+    plan: free
+    buildCommand: pip install --upgrade pip && pip install -r requirements.txt
+    startCommand: python ui_server.py --host 0.0.0.0 --no-browser
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.3
+      - key: CRAFTLAND_USER
+        sync: false
+      - key: CRAFTLAND_PASS
+        sync: false

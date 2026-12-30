@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+accounts.json
+banned_uids.json
+maps_progress.json
+maps_run.log
+maps_runner.pid
+20MATCHES_IDS.json
+proxies.txt
+.env
